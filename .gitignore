@@ -1,0 +1,10 @@
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node/Python specific ignore rules are managed inside frontend/ and backend/ subdirectories.
